@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Calvin Sya'ban Habibie Krisdian</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="Logo" class="logo-img">
+                    <a href="#" class="logo-text"></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skill</a></li>
+                    <li><a href="#projects">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section dengan Slideshow -->
+        <section id="home" class="hero">
+            <div class="slideshow-container">
+                <div class="slide active" style="background-image: url('images/slide1.jpg')"></div>
+                <div class="slide" style="background-image: url('images/slide2.png')"></div>
+                <div class="slide" style="background-image: url('images/slide3.jpg')"></div>
+                <div class="slide" style="background-image: url('images/slide4.png')"></div>
+            </div>
+            <div class="hero-content">
+                <h1>Halo, I am <span style="color: #ffffff;">Calvin</span></h1>
+                <p>I am a student of Visual Communication Design from Bina Nusantara University.</p>
+                <a href="#projects" class="btn">View my project</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Foto Profil">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About me</h2>
+                    <p>Hi, my name is Calvin Sya'ban Habibie Krisdian, a graphic designer with a focus on logo design, branding, and UI/UX. I am passionate about crafting visual identities that not only look appealing but also communicate meaning and purpose.</p>
+                    <p>For me, design is a strategic tool that connects stories, emotions, and audiences through visual harmony. I enjoy exploring new creative challenges, collaborating with others, and turning ideas into impactful visual experiences.</p>
+                    <a href="CV_Calvin_Syaban.pdf" class="btn" download>Download CV</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">My Skill</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Desain Grafis</h3>
+                        <p>Adobe Photoshop, Illustrator.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Photography</h3>
+                        <p>Adobe Lightroom</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Motion Graphics</h3>
+                        <p>Adobe After Effects, Premiere Pro.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3>3D</h3>
+                        <p>Blender</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Recent Project</h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-project="branding">
+                        <img src="images/project1.jpg" alt="Proyek Branding" class="project-image">
+                        <div class="project-content">
+                            <h3 class="project-title">Club Magazine</h3>
+                            <p class="project-description">Desain Magazine tentang imaginary golf club bernama Quantum Swingspire.</p>
+                            <div class="project-links">
+                                <a href="#" class="view-details" data-project="branding"><i class="fas fa-external-link-alt"></i> Lihat Detail</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-project="uiux">
+                        <img src="images/project2.jpg" alt="UI/UX Design" class="project-image">
+                        <div class="project-content">
+                            <h3 class="project-title">Sol & Luna Ladder Board Game</h3>
+                            <p class="project-description">Membuat design board game ladder yang bertema kosmik.</p>
+                            <div class="project-links">
+                                <a href="#" class="view-details" data-project="uiux"><i class="fas fa-external-link-alt"></i> Lihat Detail</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-project="motion">
+                        <img src="images/project3.jpg" alt="Motion Graphics" class="project-image">
+                        <div class="project-content">
+                            <h3 class="project-title">MAHEBBAT Logo Company</h3>
+                            <p class="project-description">Membuat identitas visual dari company MAHEBBAT.</p>
+                            <div class="project-links">
+                                <a href="#" class="view-details" data-project="motion"><i class="fas fa-external-link-alt"></i> Lihat Detail</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-project="illustration">
+                        <img src="images/project4.jpg" alt="Ilustrasi Digital" class="project-image">
+                        <div class="project-content">
+                            <h3 class="project-title">Fashion Graphic Design</h3>
+                            <p class="project-description">Membuat graphic design yang digunakan untuk brand fashion seperti baju, hoodie, dan lain lain.</p>
+                            <div class="project-links">
+                                <a href="#" class="view-details" data-project="illustration"><i class="fas fa-external-link-alt"></i> Lihat Detail</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="video-section">
+            <div class="container">
+                <h2 class="section-title">Thank You</h2>
+                <div class="video-container">
+                    <video autoplay muted loop controls poster="images/video-thumbnail.jpg">
+                        <source src="images/demo-reel.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutaran video.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <p>Please contact me for collaboration or further questions.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <a href="mailto:calvin@example.com">habiebie2015@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <a href="tel:+62123456789">+62 8978352842</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <span>Jakarta, Indonesia</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/calvinkrisdian" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://instagram.com/caalvinsh" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Detail Pages -->
+    <div id="project-detail-container" style="display: none;">
+        <!-- Branding Project Detail -->
+        <section id="branding-detail" class="project-detail">
+            <div class="container">
+                <a href="#" class="back-button" onclick="hideProjectDetail()">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                <div class="project-header">
+                    <h2 class="section-title">Club Magazine</h2>
+                    <p>Desain Magazine tentang imaginary golf club bernama Quantum Swingspire.</p>
+                </div>
+                
+                <div class="project-hero">
+                    <img src="images/project1-detail.jpg" alt="Branding Project">
+                </div>
+                
+                <div class="project-info">
+                    <div class="project-description">
+                        <h3>Tentang Proyek</h3>
+                        <p>Proyek branding ini bertujuan untuk menciptakan identitas visual yang creative dan berimajinasi.</p>
+                        <p>Proses dimulai dengan mengabungkan imajinasi dengan realita yang menghasilkan sesuatu yang baru.</p>
+                        
+                        <h3>Fitur Utama</h3>
+                        <ul>
+                            <li>Graphic Design</li>
+                            <li>Color palette imaginatif</li>
+                            <li>Typography </li>
+                            <li>guideline</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-details">
+                        <h3>Detail Proyek</h3>
+                        <div class="detail-item">
+                            <strong>Personal Project</strong>
+                            <span>Magazine</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Tanggal</strong>
+                            <span>june 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Graphic Design</strong>
+                            <span>Adobe Illustrator, Photoshop.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- UI/UX Project Detail -->
+        <section id="uiux-detail" class="project-detail">
+            <div class="container">
+                <a href="#" class="back-button" onclick="hideProjectDetail()">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                <div class="project-header">
+                    <h2 class="section-title">Sol & Luna Ladder Board Game</h2>
+                    <p>Membuat design board game ladder yang bertema kosmik.</p>
+                </div>
+                
+                <div class="project-hero">
+                    <img src="images/project2-detail.jpg" alt="UI/UX Design">
+                </div>
+                
+                <div class="project-info">
+                    <div class="project-description">
+                        <h3>Tentang Proyek</h3>
+                        <p>Sol & Luna Ladder merupakan permainan ular tangga dengan tambahan aturan yang memakai tema kosmik</p>
+                        
+                        <h3>Fitur Utama</h3>
+                        <ul>
+                            <li>Graphic Design</li>
+                            <li>Inovation</li>
+                            <li>Game Design</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-details">
+                        <h3>Detail Proyek</h3>
+                        <div class="detail-item">
+                            <strong>Personal Project</strong>
+                            <span>Board Game</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Tanggal</strong>
+                            <span>November 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Game</strong>
+                            <span>Adobe Illustartor, Photoshop.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Motion Graphics Project Detail -->
+        <section id="motion-detail" class="project-detail">
+            <div class="container">
+                <a href="#" class="back-button" onclick="hideProjectDetail()">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                <div class="project-header">
+                    <h2 class="section-title">MAHEBBAT Logo Company</h2>
+                    <p>Membuat identitas visual dari company MAHEBBAT.</p>
+                </div>
+                
+                <div class="project-hero">
+                    <img src="images/project3-detail.jpg" alt="Motion Graphics">
+                </div>
+                
+                <div class="project-info">
+                    <div class="project-description">
+                        <h3>Tentang Proyek</h3>
+                        <p>Membuat Brand identity dari company MAHEBBAT yang bergerak dalam bisni batu alam</p>
+                        
+                        <h3>Fitur Utama</h3>
+                        <ul>
+                            <li>Graphic Design</li>
+                            <li>Mockup</li>
+                            <li>Brand Identity</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-details">
+                        <h3>Detail Proyek</h3>
+                        <div class="detail-item">
+                            <strong>Klien</strong>
+                            <span>MAHEBBAT</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Tanggal</strong>
+                            <span>Agustus 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Design</strong>
+                            <span>Adobe Illustrator, Photoshop.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Illustration Project Detail -->
+        <section id="illustration-detail" class="project-detail">
+            <div class="container">
+                <a href="#" class="back-button" onclick="hideProjectDetail()">
+                    <i class="fas fa-arrow-left"></i> Kembali ke Portofolio
+                </a>
+                <div class="project-header">
+                    <h2 class="section-title">Fashion Graphic Design</h2>
+                    <p>Membuat graphic design yang digunakan untuk brand fashion seperti baju, hoodie, dan lain lain.</p>
+                </div>
+                
+                <div class="project-hero">
+                    <img src="images/project4-detail.jpg" alt="Digital Illustration">
+                </div>
+                
+                <div class="project-info">
+                    <div class="project-description">
+                        <h3>Tentang Proyek</h3>
+                        <p>Mengolah visual yang dijadikan graphic desain untuk kebutuhan fashion.</p>
+                        
+                        <h3>Fitur Utama</h3>
+                        <ul>
+                            <li>Graphic Design</li>
+                            <li>Mockup</li>
+                            <li>Creativity</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-details">
+                        <h3>Detail Proyek</h3>
+                        <div class="detail-item">
+                            <strong>Klien</strong>
+                            <span>Kelvin Hafas</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Tanggal</strong>
+                            <span>Juli 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Design</strong>
+                            <span>Adobe Illustrator, Photoshop.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Calvin Sya'ban Habibie Krisdian. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
